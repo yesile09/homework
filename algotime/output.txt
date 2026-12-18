@@ -1,0 +1,4 @@
+N = 4, K = 5, M = 6
+a) linear search x K (unsorted): 0.000004 s, found 2
+b) quick sort: 0.000004 s
+c) binary search x K (sorted):   0.000001 s, found 2
